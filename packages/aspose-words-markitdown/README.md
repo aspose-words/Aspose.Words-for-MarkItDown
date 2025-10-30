@@ -4,13 +4,10 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 ## Overview
-**Aspose.Words for MarkItDown** is a free plugin for [MarkItDown](https://github.com/microsoft/markitdown) based on [Aspose.Words for Python via .Net](https://products.aspose.com/words/python-net/) commercial library.
-
-## Design for
-
-The popular **MarkItdown** tool supports limited file conversions.  
+**Aspose.Words for MarkItDown** is a free plugin for [MarkItDown](https://github.com/microsoft/markitdown) based on [Aspose.Words for Python via .Net](https://products.aspose.com/words/python-net/) commercial library.  
+The plugin is designed for parsing multiple document formats and converting them into Markdown suitable for AI processing.  
 **Aspose.Words** plugin allows you to process new formats as `.doc`, `.rtf`, `.odt`, `.mhtml`, `.mobi` and `.azw3`.  
-Moreover, you can get better conversion for `.docx`, `.pdf`, `.html`, `.epub` and `.txt` formats without modification of your code.
+Moreover, you can get better conversion for `.docx`, `.pdf`, `.html`, `.epub` and `.txt` documents without your code modification.
 
 
 ## Features
@@ -23,7 +20,7 @@ Moreover, you can get better conversion for `.docx`, `.pdf`, `.html`, `.epub` an
 
 - [MarkItDown](https://github.com/microsoft/markitdown) version 0.1.0 or higher.
 - [Aspose.Words for Python via .Net](https://products.aspose.com/words/python-net/). This library is a [commercial product](https://purchase.aspose.com/buy/words/python).  
-You'll need to obtain valid license for Aspose.Words. The package will install this dependency, but you're responsible for complying with Aspose's licensing terms.
+You'll need to obtain a valid license for Aspose.Words. The package will install this dependency, but you're responsible for complying with Aspose's licensing terms.
 
 ## Installation
 
@@ -61,7 +58,7 @@ Basic usage in Python:
 ```python
 from markitdown import MarkItDown
 
-md = MarkItDown(enable_plugins=False) # Set to True to enable the plugin
+md = MarkItDown(enable_plugins=True) # Set to True to enable the plugin
 result = md.convert("test.doc")
 print(result.text_content)
 ```
@@ -81,7 +78,12 @@ export ASPOSE_WORDS_LICENSE_PATH="/path/to/license/aspose.words.lic"
 ```
 set ASPOSE_WORDS_LICENSE_PATH=c:\path\to\license\aspose.words.lic
 ```
+**Python API:**
+```
+from aspose_words_markitdown import LicenseManager
 
+LicenseManager().apply_license("/path/to/license/aspose.words.lic")
+```
 
 ## Running Tests
 

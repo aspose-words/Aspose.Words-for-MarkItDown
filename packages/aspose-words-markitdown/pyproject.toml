@@ -5,20 +5,18 @@ build-backend = "hatchling.build"
 [project]
 name = "aspose-words-markitdown"
 dynamic = ["version"]
-description = 'Aspose.Words plugin for the "markitdown" library'
+description = "Aspose.Words plugin for MarkItDown"
 readme = "README.md"
 requires-python = ">=3.13"
 license = "MIT"
 keywords = ["aspose", "markitdown", "markdown", "plugin", "word", "doc", "epub", "mhtml", "pdf", "rtf", "odt", "conversion"]
-authors = [
-  { name = "Alexey Butalov", email = "alexey.butalov@aspose.com" },
+authors = [  
+  { name = "Aspose", email = "support@aspose.com" }
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3.13",
-  "Programming Language :: Python :: Implementation :: CPython",
-  "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
   "markitdown>=0.1.0a1",
@@ -26,9 +24,11 @@ dependencies = [
 ]
 
 [project.urls]
-Documentation = "https://github.com/microsoft/markitdown#readme"
-Issues = "https://github.com/microsoft/markitdown/issues"
-Source = "https://github.com/microsoft/markitdown"
+Documentation = "https://github.com/aspose-words/Aspose.Words-for-MarkItDown#readme"
+Repository = "https://github.com/aspose-words/Aspose.Words-for-MarkItDown"
+Examples = "https://github.com/aspose-words/Aspose.Words-for-MarkItDown/blob/main/packages/aspose-words-markitdown/tests/test_plugin.py"
+"Free Support" = "https://forum.aspose.com/c/words/8"
+
 
 [tool.hatch.version]
 path = "src/aspose_words_markitdown/__about__.py"
