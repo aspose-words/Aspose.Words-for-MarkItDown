@@ -20,7 +20,7 @@ classifiers = [
 ]
 dependencies = [
   "markitdown>=0.1.0a1",
-  "aspose-words>=25.10.0"
+  "aspose-words>=25.11.0"
 ]
 
 [project.urls]

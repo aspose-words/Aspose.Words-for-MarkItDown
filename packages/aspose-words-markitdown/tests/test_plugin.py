@@ -1,9 +1,12 @@
 import pytest
-import os, logging
+import os, logging, sys
 
 from markitdown import MarkItDown
 
-from aspose_words_markitdown import LicenseManager, ResourceResolver
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src', 'aspose_words_markitdown')))
+from aspose_words_converter import ResourceResolver
+from _plugin import LicenseManager
+
 import verify_utils
 
 
@@ -28,7 +31,7 @@ def prepare_test_env():
     ("test.odt"),
     ("test.rtf"),
     ("test.pdf"),
-    # ("equations.docx") TODO WORDSNET-28766
+    ("equations.docx")
 ])
 def test_plugin_convert(filename) -> None:
     md_filename = verify_utils.get_in_artifact_dir(filename + ".md")
@@ -81,5 +84,5 @@ def test_plugin_resolve_resource(filename) -> None:
 
 
 if __name__ == "__main__":
-    #prepare_test_env()
-    test_plugin_convert("equations.docx")
+    LicenseManager().apply_license()
+    test_plugin_resolve_resource("html-resource\\test.html")

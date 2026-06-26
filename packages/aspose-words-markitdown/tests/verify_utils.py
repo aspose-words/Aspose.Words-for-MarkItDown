@@ -25,9 +25,9 @@ def get_in_artifact_dir(filename: str) -> str:
 
 
 def verify_files(md_filename: str, expected_filename: str) -> None:
-    with open(md_filename, "r") as f:
+    with open(md_filename, "r", encoding="utf-8") as f:
         md_text = f.read()    
-    with open(expected_filename, "r") as f:
+    with open(expected_filename, "r", encoding="utf-8") as f:
         expected_text = f.read()    
     
     if (md_text != expected_text):

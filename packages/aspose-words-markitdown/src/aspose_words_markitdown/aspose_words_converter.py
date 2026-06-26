@@ -59,7 +59,7 @@ class AsposeWordsConverter:
         md_data = BytesIO()
         save_options = aw.saving.MarkdownSaveOptions()
         save_options.export_images_as_base64 = True
-        save_options.office_math_export_mode = aw.saving.MarkdownOfficeMathExportMode.LATEX
+        save_options.office_math_export_mode = aw.saving.MarkdownOfficeMathExportMode.MARK_IT_DOWN
         save_options.encoding = MARKDOWN_ENCODING
         document.save(stream=md_data, save_options=save_options)
         return (md_data, document.built_in_document_properties.title or "")

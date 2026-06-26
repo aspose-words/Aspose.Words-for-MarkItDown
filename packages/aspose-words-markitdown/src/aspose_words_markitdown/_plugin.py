@@ -10,7 +10,7 @@ from markitdown import (
     PRIORITY_SPECIFIC_FILE_FORMAT
 )
 import aspose.words as aw
-from aspose_words_markitdown.aspose_words_converter import AsposeWordsConverter
+from aspose_words_converter import AsposeWordsConverter
 
 
 __plugin_interface_version__ = (

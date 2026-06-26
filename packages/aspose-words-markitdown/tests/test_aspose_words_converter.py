@@ -1,9 +1,12 @@
 import pytest
 from pathlib import Path
-import os, logging   
+import os, logging, sys   
 from io import BytesIO
 
-from aspose_words_markitdown import AsposeWordsConverter, LicenseManager, ResourceResolver
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src', 'aspose_words_markitdown')))
+from aspose_words_converter import AsposeWordsConverter, ResourceResolver
+from _plugin import LicenseManager
+
 import verify_utils
 import aspose.words as aw   
 
@@ -55,7 +58,7 @@ def test_get_aspose_format(extension: str, mimetype: str, aspose_format: aw.Load
     ("test.odt"),
     ("test.rtf"),
     ("test.pdf"),
-    #("equations.docx") TODO WORDSNET-28766
+    ("equations.docx")
 ])
 def test_asposewordsconverter(filename) -> None:
     md_filename = verify_utils.get_in_artifact_dir(os.path.join("converter", filename) + ".md")
@@ -112,5 +115,5 @@ def test_resourceresolver(filename) -> None:
 
 
 if __name__ == "__main__":
-    #prepare_test_env()
-    test_resourceresolver("html\\test.html")
+    LicenseManager().apply_license()
+    test_resourceresolver("html-resource\\test.html")
